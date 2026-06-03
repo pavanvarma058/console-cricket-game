@@ -1,0 +1,14 @@
+/Users/yeswanth/Projects/console-cricket-game/bin/Debug/net10.0/console-cricket-game
+/Users/yeswanth/Projects/console-cricket-game/bin/Debug/net10.0/console-cricket-game.deps.json
+/Users/yeswanth/Projects/console-cricket-game/bin/Debug/net10.0/console-cricket-game.runtimeconfig.json
+/Users/yeswanth/Projects/console-cricket-game/bin/Debug/net10.0/console-cricket-game.dll
+/Users/yeswanth/Projects/console-cricket-game/bin/Debug/net10.0/console-cricket-game.pdb
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.AssemblyInfoInputs.cache
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.AssemblyInfo.cs
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.csproj.CoreCompileInputs.cache
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.dll
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/refint/console-cricket-game.dll
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.pdb
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/console-cricket-game.genruntimeconfig.cache
+/Users/yeswanth/Projects/console-cricket-game/obj/Debug/net10.0/ref/console-cricket-game.dll
